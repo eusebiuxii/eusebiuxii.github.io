@@ -174,6 +174,10 @@ just turn it off.
 - **App Uninstaller** — right-click an app in the dock or app grid and choose
   _Uninstall_, like on Windows or a phone. It asks if you're sure first. See
   [below](#uninstalling-apps-from-the-right-click-menu).
+- **App Volumes** — a volume slider for every running app, like the volume
+  mixer on Windows. Click the arrow next to the volume slider in the quick
+  settings to open it. It even lists apps that are silent right now, so you
+  can turn down notification sounds before the next one plays.
 - **Blur my Shell** — blurs the background of the overview, lock screen, dock
   and top bar. It makes everything look better; I keep the defaults on a
   desktop. On a laptop, see [below](#blur-my-shell-on-a-laptop).
@@ -223,6 +227,10 @@ Situational ones:
   most of the time.
 - **Quick Settings Tweaks** — per-app volume in the quick settings menu, and
   notifications there instead of under the calendar.
+
+  > **Pitfall:** Quick Settings Tweaks tends to be slow to update after a new
+  > GNOME release, and can be unstable until it catches up. If per-app volume
+  > is all you want from it, use **App Volumes** (above) instead.
 - **Apps on Top** — moves the apps icon to the start of the dock. Only needed
   if you _don't_ use Dash to Dock, which has this built in.
 
