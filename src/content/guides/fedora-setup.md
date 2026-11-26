@@ -171,6 +171,9 @@ just turn it off.
 - **Alphabetical App Grid** — sorts the app grid and folders alphabetically.
   You can choose whether folders go first, and whether their contents get
   sorted too.
+- **App Uninstaller** — right-click an app in the dock or app grid and choose
+  _Uninstall_, like on Windows or a phone. It asks if you're sure first. See
+  [below](#uninstalling-apps-from-the-right-click-menu).
 - **Blur my Shell** — blurs the background of the overview, lock screen, dock
   and top bar. It makes everything look better; I keep the defaults on a
   desktop. On a laptop, see [below](#blur-my-shell-on-a-laptop).
@@ -304,6 +307,36 @@ Laptop with an AI / Copilot key? It can open Clipboard History too — see
 While you're in its settings, I raise the history size (mine keeps 3000
 items) and widen the menu a little (43% of the screen), so long copied lines
 are readable.
+
+### Uninstalling apps from the right-click menu
+
+Stock GNOME has no quick way to uninstall an app: you have to find it in
+Software or use the terminal. **App Uninstaller** (by becabdev) adds an
+_Uninstall_ item to the right-click menu of any app in the dock or app grid.
+Before removing anything, it shows a confirmation pop-up with how the app was
+installed (Flatpak, dnf package…) and which other packages would be removed
+with it.
+
+It isn't on extensions.gnome.org. Instead, download
+`app-uninstaller@becabdev.shell-extension.zip` from the
+[Releases page of its GitHub](https://github.com/becabdev/app_uninstaller_gnome/releases),
+then, from the folder you downloaded it to, install it with:
+
+```bash
+gnome-extensions install app-uninstaller@becabdev.shell-extension.zip
+```
+
+Then log out and back in, and turn it on in Extension Manager or the
+Extensions app.
+
+If you'd rather install from extensions.gnome.org,
+[Uninstall Button](https://extensions.gnome.org/extension/9465/uninstall-button/)
+does a similar job: it adds _Uninstall_ to the same menu and removes the app
+with dnf, Flatpak or Snap.
+
+> **Pitfall:** Uninstall Button only works on Fedora and, at the time of
+> writing, only lists support for GNOME 49. If your GNOME version is newer,
+> see [version compatibility](#version-compatibility).
 
 ## 5. Installing apps
 
