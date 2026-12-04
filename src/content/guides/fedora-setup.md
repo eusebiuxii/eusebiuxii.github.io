@@ -197,6 +197,9 @@ just turn it off.
     desktops.
 - **Desktop Icons NG (DING)** — puts icons (folders, AppImages, documents…) on
   the desktop. I turn off _Show personal folder_ in its settings.
+- **Dynamic Music Pill** — a small music UI pill on the right hand side of 
+  the dock. Can be used to skip songs, pause/play, as well as it just looks cool 
+  (especially with the realtime visualiser)
 - **Emoji Copy** — quick access to emojis from the top bar.
 - **GNOME Fuzzy App Search** — forgives small typos when searching for apps,
   showing close matches instead of nothing.
