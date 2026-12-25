@@ -180,7 +180,8 @@ just turn it off.
   can turn down notification sounds before the next one plays.
 - **Blur my Shell** — blurs the background of the overview, lock screen, dock
   and top bar. It makes everything look better; I keep the defaults on a
-  desktop. On a laptop, see [below](#blur-my-shell-on-a-laptop).
+  desktop. On a laptop, see [below](#blur-my-shell-on-a-laptop). If text in
+  app folders turns black, see [below](#black-text-in-app-folders).
 - **Clipboard History** — like the clipboard history on Windows: keeps track of
   what you've copied. See [below](#clipboard-history-on-super--v) to put it on
   the same shortcut.
@@ -265,6 +266,19 @@ battery life.
 > **App folders** always use dynamic blur; there's no static option for them.
 > If opening folders feels slow, the only option is turning their blur off in
 > _Blur my Shell → App folders_.
+
+### Black text in app folders
+
+If you open a folder in the app grid and the folder name, the app names and
+the edit (pencil) button in the top right are black, making them hard to read
+on the dark background, Blur my Shell's folder style is set to **Light**. That
+style forces dark text, which only works with the light system style. Mine
+flipped to Light at some point without me changing it.
+
+To fix it: _Blur my Shell → Shell → Overview → App folder settings →
+Appearance → Application folder dialogs style → **Automatic**_. Automatic is
+the default and follows the system's light or dark style. The change shows up
+the next time you open a folder.
 
 ### Brightness control on a desktop
 
